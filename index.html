@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff4f7"><title>Luciely & Franco — Nosso cantinho</title>
+<style>
+:root{--pink:#d987a4;--deep:#9c536f;--pale:#fff4f7;--ink:#59434c;--muted:#927b84;--line:#f1dce4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pale);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+header{padding:20px 7vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);background:#fff9fb;position:sticky;top:0;z-index:5}
+.brand{font-size:18px;letter-spacing:.06em;color:var(--deep)}nav{display:flex;gap:20px;font:12px Arial,sans-serif}nav a{color:var(--muted);text-decoration:none}
+.hero{min-height:76vh;display:grid;place-items:center;text-align:center;padding:65px 20px;background:radial-gradient(ellipse at 50% 35%,#fff 0,#fff4f7 62%,#fbe8ef 100%);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#e8b6c8;font-size:110px;opacity:.35}.hero:before{left:7%;top:16%;transform:rotate(-18deg)}.hero:after{right:8%;bottom:12%;font-size:145px;transform:rotate(16deg)}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.23em;text-transform:uppercase;color:var(--pink)}
+h1{font-size:clamp(48px,9vw,92px);font-weight:400;line-height:.98;margin:18px 0;color:var(--deep)}h1 span{font-style:italic;color:#c77c98}
+.subtitle{font-size:19px;color:var(--muted);max-width:490px;line-height:1.7;margin:22px auto 30px}
+.pill{display:inline-block;padding:13px 23px;border-radius:99px;background:var(--deep);color:white;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em}
+section{padding:76px 7vw;max-width:1160px;margin:auto}.section-head{text-align:center;margin-bottom:34px}.section-head h2{font-size:38px;font-weight:400;color:var(--deep);margin:10px 0}.section-head p{font:14px Arial,sans-serif;color:var(--muted);line-height:1.7}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.photo{background:white;padding:10px 10px 17px;box-shadow:0 8px 28px #a85e7912;transform:rotate(var(--r));cursor:pointer;transition:.2s}.photo:hover{transform:rotate(0) translateY(-4px)}.photo img{display:block;width:100%;height:290px;object-fit:cover;border-radius:3px}.photo small{display:block;text-align:center;margin-top:13px;color:var(--muted);font-style:italic;font-size:15px}
+.note{max-width:720px;margin:auto;background:#fff;border:1px solid var(--line);padding:42px 36px;text-align:center;box-shadow:0 12px 35px #a85e7910}.note .heart{font-size:30px;color:var(--pink)}.note p{font-size:19px;line-height:1.9;color:#725965}.signature{font-style:italic;color:var(--deep);font-size:24px;margin-top:24px}
+.music{max-width:650px;margin:auto;background:#fff;border:1px solid var(--line);padding:28px;border-radius:18px;text-align:center}.disc{width:82px;height:82px;border-radius:50%;margin:0 auto 16px;background:radial-gradient(circle,#fff 0 8%,#d98ba7 9% 18%,#f3c9d8 19% 100%);box-shadow:0 5px 18px #a85e7928}.music p{font:14px Arial,sans-serif;color:var(--muted);line-height:1.6}.music audio{width:100%;margin:12px 0}.music input{max-width:100%;font:12px Arial,sans-serif;color:var(--muted)}
+.lightbox{display:none;position:fixed;inset:0;background:#2d1822eF;z-index:10;align-items:center;justify-content:center;padding:20px}.lightbox.open{display:flex}.lightbox img{max-width:95vw;max-height:88vh;object-fit:contain;border:8px solid white;border-radius:5px}.lightbox button{position:absolute;top:18px;right:22px;border:0;background:white;border-radius:50%;width:40px;height:40px;font-size:24px;color:var(--deep)}
+footer{text-align:center;padding:36px 20px;color:#a98b97;font:12px Arial,sans-serif;border-top:1px solid var(--line)}footer span{color:var(--pink)}
+@media(max-width:700px){header{padding:16px 5vw}.brand{font-size:15px}nav{gap:12px;font-size:10px}.gallery{grid-template-columns:repeat(2,1fr);gap:14px}.photo img{height:210px}section{padding:58px 6vw}.note{padding:30px 22px}.note p{font-size:17px}}
+@media(max-width:420px){nav{gap:8px}nav a{font-size:9px}.photo img{height:165px}.photo{padding:7px 7px 13px}}
+</style></head><body>
+<header><div class="brand">L & F ♡</div><nav><a href="#fotos">FOTOS</a><a href="#mensagem">MENSAGEM</a><a href="#musica">MÚSICA</a></nav></header>
+<main>
+<div class="hero"><div><h1>Luciely <span>&</span><br>Franco</h1><p class="subtitle">A distância muda os lugares, mas não muda o carinho que existe entre nós.</p><a class="pill" href="#fotos">MOMENTOS NOSSOS ↓</a></div></div>
+<section id="fotos"><div class="section-head"><div class="eyebrow">pequenos momentos, grandes lembranças</div><h2>Nossas memórias</h2><p>Cada foto guarda um pedacinho da nossa história. Toque em uma delas para ver maior.</p></div>
+<div class="gallery">
+<div class="photo" style="--r:-1.5deg"><img src="fotos/foto1.jpg" alt="Foto de Luciely e Franco"><small>Um momento especial nosso</small></div>
+<div class="photo" style="--r:1.2deg"><img src="fotos/foto2.jpg" alt="Retrato ilustrado do casal"><small>Uma versão nossa em desenho</small></div>
+<div class="photo" style="--r:-.8deg"><img src="fotos/foto3.jpg" alt="Lembrança carinhosa do casal"><small>Um carinho guardado</small></div>
+<div class="photo" style="--r:1.5deg"><img src="fotos/foto4.jpg" alt="Passeio de Luciely e Franco"><small>Um passeio juntos</small></div>
+<div class="photo" style="--r:-1.2deg"><img src="fotos/foto5.jpg" alt="Beijo do casal"><small>Um beijo para guardar</small></div>
+<div class="photo" style="--r:1deg"><img src="fotos/foto6.jpg" alt="Mãos do casal"><small>De mãos dadas</small></div>
+<div class="photo" style="--r:-1deg"><img src="fotos/foto7.jpg" alt="Selfie divertida do casal"><small>Nossas brincadeiras</small></div>
+</div></section>
+<section id="mensagem"><div class="section-head"><h2>Uma mensagem para você</h2></div><div class="note"><div class="heart">♡</div><p>Desde a primeira vez em que te vi senti no meu coração que você seria a pessoa mais importante da minha vida e eu tinha razão não consigo viver semm vocêeeeee eu te amo muitoooo Luciely :)</p><div class="signature">Com amor, Franco.</div></div></section>
+<section id="musica"><div class="section-head"><div class="eyebrow">Dê play e pense em nós</div><h2>Uma música para nós</h2></div><div class="music"><div class="disc"></div><div style="font-size:20px;color:var(--deep);margin-bottom:14px">Hecha Pa' Mí</div><div style="position:relative;width:100%;max-width:320px;height:80px;overflow:hidden;border-radius:12px;margin:12px auto 0"><iframe src="https://www.youtube-nocookie.com/embed/y9qtkAjxU1w?rel=0" title="Hecha Pa' Mí — Grupo Frontera" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div></section>
+</main><div class="lightbox" id="lightbox"><button aria-label="Fechar" id="close">×</button><img id="largePhoto" alt="Foto ampliada"></div><footer>Feito com <span>♡</span> por Franco, para Luciely.</footer>
+<script>
+const lb=document.getElementById('lightbox'), large=document.getElementById('largePhoto');
+document.querySelectorAll('.photo img').forEach(img=>img.addEventListener('click',()=>{large.src=img.src;lb.classList.add('open')}));
+document.getElementById('close').onclick=()=>lb.classList.remove('open');lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open')});
+const input=document.getElementById('audioFile'),player=document.getElementById('player');input.addEventListener('change',()=>{if(input.files&&input.files[0]){player.src=URL.createObjectURL(input.files[0]);player.play().catch(()=>{})}});
+</script></body></html>
